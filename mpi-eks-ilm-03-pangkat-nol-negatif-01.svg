@@ -1,0 +1,33 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="28" fill="#FFFDF0"/>
+  <text x="200" y="55" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="900" font-size="24" fill="#FF7096">a⁰ = 1   dan   a⁻ⁿ = 1/aⁿ</text>
+
+  <!-- kartu a^0 = 1 -->
+  <g transform="translate(45,90)">
+    <rect width="140" height="140" rx="22" fill="#2ECC71" opacity="0.15" stroke="#27AE60" stroke-width="3"/>
+    <text x="70" y="60" text-anchor="middle" font-size="34" font-weight="900" fill="#1D3557" font-family="Segoe UI, sans-serif">a⁰</text>
+    <text x="70" y="100" text-anchor="middle" font-size="20" fill="#1D3557" font-family="Segoe UI, sans-serif">=</text>
+    <text x="70" y="130" text-anchor="middle" font-size="34" font-weight="900" fill="#27AE60" font-family="Segoe UI, sans-serif">1</text>
+  </g>
+
+  <!-- kartu a^-n = 1/a^n -->
+  <g transform="translate(215,90)">
+    <rect width="140" height="140" rx="22" fill="#FF7096" opacity="0.12" stroke="#E05780" stroke-width="3"/>
+    <text x="70" y="55" text-anchor="middle" font-size="30" font-weight="900" fill="#1D3557" font-family="Segoe UI, sans-serif">a⁻ⁿ</text>
+    <line x1="35" y1="78" x2="105" y2="78" stroke="#1D3557" stroke-width="3"/>
+    <text x="70" y="72" text-anchor="middle" font-size="22" font-weight="800" fill="#1D3557" font-family="Segoe UI, sans-serif">1</text>
+    <text x="70" y="105" text-anchor="middle" font-size="22" font-weight="800" fill="#E05780" font-family="Segoe UI, sans-serif">aⁿ</text>
+  </g>
+
+  <!-- panah berputar melambangkan kebalikan -->
+  <path d="M 95 250 C 150 290, 250 290, 305 250" stroke="#FFD166" stroke-width="5" fill="none" stroke-linecap="round" marker-end="url(#arrowHead)"/>
+  <defs>
+    <marker id="arrowHead" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+      <polygon points="0,0 7,3 0,6" fill="#EE9B00"/>
+    </marker>
+  </defs>
+
+  <rect x="40" y="300" width="320" height="64" rx="20" fill="#EAF4FE" stroke="#FF7096" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="200" y="328" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#1D3557">Pangkat negatif artinya</text>
+  <text x="200" y="350" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#1D3557">kebalikan (1 per bilangan)</text>
+</svg>

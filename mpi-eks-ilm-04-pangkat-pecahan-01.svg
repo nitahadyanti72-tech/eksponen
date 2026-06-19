@@ -1,0 +1,21 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="28" fill="#FFFDF0"/>
+  <text x="200" y="55" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="900" font-size="22" fill="#FF7096">aᵐ/ⁿ = ⁿ√(aᵐ)</text>
+
+  <!-- simbol akar besar -->
+  <g transform="translate(70,100)">
+    <path d="M0 70 L20 90 L50 20 L260 20" stroke="#457B9D" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="45" y="0" font-size="22" font-weight="900" fill="#457B9D" font-family="Segoe UI, sans-serif">3</text>
+    <text x="140" y="65" font-size="40" font-weight="900" fill="#1D3557" font-family="Segoe UI, sans-serif">8²</text>
+  </g>
+
+  <text x="200" y="215" text-anchor="middle" font-size="30" font-weight="900" fill="#1D3557" font-family="Segoe UI, sans-serif">=</text>
+
+  <g transform="translate(140,230)">
+    <circle cx="60" cy="35" r="50" fill="#FFD166" opacity="0.25" stroke="#EE9B00" stroke-width="3"/>
+    <text x="60" y="48" text-anchor="middle" font-size="40" font-weight="900" fill="#EE9B00" font-family="Segoe UI, sans-serif">4</text>
+  </g>
+
+  <rect x="40" y="320" width="320" height="64" rx="20" fill="#EAF4FE" stroke="#FF7096" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="200" y="348" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#1D3557">Pangkat (m/n) = akar pangkat n dari aᵐ</text>
+</svg>

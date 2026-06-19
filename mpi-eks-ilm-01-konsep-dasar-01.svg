@@ -1,0 +1,40 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="28" fill="#FFFDF0"/>
+  <text x="200" y="60" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="900" font-size="30" fill="#FF7096">2⁴ = 16</text>
+
+  <!-- 4 kelompok berisi 2 kotak, melambangkan 2 x 2 x 2 x 2 -->
+  <g font-family="Segoe UI, sans-serif">
+    <!-- kelompok 1 -->
+    <g transform="translate(40,110)">
+      <rect width="34" height="34" rx="6" fill="#2A9D8F"/>
+      <rect x="40" width="34" height="34" rx="6" fill="#2A9D8F"/>
+      <text x="37" y="60" text-anchor="middle" font-size="14" fill="#1D3557" font-weight="700">faktor 1</text>
+    </g>
+    <text x="120" y="135" font-size="26" fill="#1D3557" font-weight="900">×</text>
+    <!-- kelompok 2 -->
+    <g transform="translate(140,110)">
+      <rect width="34" height="34" rx="6" fill="#E76F51"/>
+      <rect x="40" width="34" height="34" rx="6" fill="#E76F51"/>
+      <text x="37" y="60" text-anchor="middle" font-size="14" fill="#1D3557" font-weight="700">faktor 2</text>
+    </g>
+    <text x="222" y="135" font-size="26" fill="#1D3557" font-weight="900">×</text>
+    <!-- kelompok 3 -->
+    <g transform="translate(242,110)">
+      <rect width="34" height="34" rx="6" fill="#FF7096"/>
+      <rect x="40" width="34" height="34" rx="6" fill="#FF7096"/>
+      <text x="37" y="60" text-anchor="middle" font-size="14" fill="#1D3557" font-weight="700">faktor 3</text>
+    </g>
+    <text x="324" y="135" font-size="26" fill="#1D3557" font-weight="900">×</text>
+
+    <!-- kelompok 4 di baris bawah -->
+    <g transform="translate(170,190)">
+      <rect width="34" height="34" rx="6" fill="#FFD166"/>
+      <rect x="40" width="34" height="34" rx="6" fill="#FFD166"/>
+      <text x="37" y="60" text-anchor="middle" font-size="14" fill="#1D3557" font-weight="700">faktor 4</text>
+    </g>
+  </g>
+
+  <rect x="40" y="280" width="320" height="70" rx="20" fill="#EAF4FE" stroke="#FF7096" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="200" y="313" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" font-weight="800" fill="#1D3557">basis (a) dikalikan</text>
+  <text x="200" y="336" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="17" font-weight="800" fill="#1D3557">sebanyak pangkat (n) kali</text>
+</svg>

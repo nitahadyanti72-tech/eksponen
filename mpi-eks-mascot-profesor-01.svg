@@ -1,0 +1,27 @@
+<svg viewBox="0 0 220 240" xmlns="http://www.w3.org/2000/svg">
+  <!-- antena -->
+  <line x1="110" y1="10" x2="110" y2="34" stroke="#457B9D" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="110" cy="8" r="9" fill="#FFD166" stroke="#EE9B00" stroke-width="2"/>
+
+  <!-- kepala -->
+  <rect x="50" y="34" width="120" height="100" rx="28" fill="#D0E1FD" stroke="#457B9D" stroke-width="4"/>
+  <rect x="68" y="58" width="84" height="44" rx="16" fill="#1D3557"/>
+  <circle cx="92" cy="80" r="10" fill="#7FDBFF"/>
+  <circle cx="128" cy="80" r="10" fill="#7FDBFF"/>
+  <circle cx="92" cy="80" r="4" fill="#FFFFFF"/>
+  <circle cx="128" cy="80" r="4" fill="#FFFFFF"/>
+  <path d="M98 112 Q110 120 122 112" stroke="#457B9D" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- telinga -->
+  <rect x="34" y="68" width="16" height="34" rx="8" fill="#FF7096"/>
+  <rect x="170" y="68" width="16" height="34" rx="8" fill="#FF7096"/>
+
+  <!-- badan -->
+  <rect x="62" y="134" width="96" height="86" rx="24" fill="#FFFFFF" stroke="#457B9D" stroke-width="4"/>
+  <circle cx="110" cy="178" r="28" fill="#FFD166" stroke="#EE9B00" stroke-width="3"/>
+  <text x="110" y="188" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="26" font-weight="900" fill="#1D3557">xⁿ</text>
+
+  <!-- lengan -->
+  <rect x="36" y="148" width="26" height="16" rx="8" fill="#FF7096"/>
+  <rect x="158" y="148" width="26" height="16" rx="8" fill="#FF7096"/>
+</svg>

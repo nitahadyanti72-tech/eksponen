@@ -1,0 +1,24 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradBermain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#FFFDF0" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="92" fill="url(#gradBermain)"/>
+  <circle cx="100" cy="100" r="92" fill="none" stroke="#ffffff" stroke-opacity="0.5" stroke-width="3"/>
+  <!-- Gamepad -->
+  <g transform="translate(100,104)">
+    <path d="M-60 -10 C -60 -34 -40 -38 -22 -38 L 22 -38 C 40 -38 60 -34 60 -10 C 60 14 50 36 34 36 C 24 36 20 22 8 22 L -8 22 C -20 22 -24 36 -34 36 C -50 36 -60 14 -60 -10 Z" fill="#FF7096"/>
+    <path d="M-60 -10 C -60 -34 -40 -38 -22 -38 L 22 -38 C 40 -38 60 -34 60 -10 C 60 14 50 36 34 36 C 24 36 20 22 8 22 L -8 22 C -20 22 -24 36 -34 36 C -50 36 -60 14 -60 -10 Z" fill="none" stroke="#E05780" stroke-width="3"/>
+    <!-- D-pad -->
+    <rect x="-46" y="-12" width="8" height="22" rx="2" fill="#FFFDF0"/>
+    <rect x="-53" y="-5" width="22" height="8" rx="2" fill="#FFFDF0"/>
+    <!-- buttons -->
+    <circle cx="34" cy="-14" r="7" fill="#FFD166"/>
+    <circle cx="48" cy="0" r="7" fill="#FFFDF0"/>
+    <circle cx="34" cy="14" r="7" fill="#FFFDF0"/>
+    <circle cx="20" cy="0" r="7" fill="#FFD166"/>
+  </g>
+  <text x="146" y="60" font-family="Segoe UI, sans-serif" font-weight="900" font-size="28" fill="#1D3557" stroke="#FFFFFF" stroke-width="0.6">⚡</text>
+</svg>

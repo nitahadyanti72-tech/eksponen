@@ -1,0 +1,28 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" rx="28" fill="#FFFDF0"/>
+  <text x="200" y="55" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="900" font-size="24" fill="#FF7096">aᵐ × aⁿ = aᵐ⁺ⁿ</text>
+
+  <!-- Timbangan -->
+  <g>
+    <rect x="195" y="100" width="10" height="160" rx="4" fill="#457B9D"/>
+    <polygon points="160,260 240,260 225,280 175,280" fill="#1D3557"/>
+    <line x1="100" y1="130" x2="300" y2="130" stroke="#1D3557" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="200" cy="130" r="10" fill="#FFD166" stroke="#1D3557" stroke-width="3"/>
+
+    <!-- piring kiri -->
+    <line x1="100" y1="130" x2="100" y2="190" stroke="#95A5A6" stroke-width="3"/>
+    <line x1="60" y1="190" x2="140" y2="190" stroke="#95A5A6" stroke-width="3"/>
+    <path d="M55 190 Q100 230 145 190" fill="#D0E1FD" stroke="#457B9D" stroke-width="3"/>
+    <text x="100" y="180" text-anchor="middle" font-size="22" font-weight="900" fill="#1D3557" font-family="Segoe UI, sans-serif">aᵐ</text>
+
+    <!-- piring kanan -->
+    <line x1="300" y1="130" x2="300" y2="190" stroke="#95A5A6" stroke-width="3"/>
+    <line x1="260" y1="190" x2="340" y2="190" stroke="#95A5A6" stroke-width="3"/>
+    <path d="M255 190 Q300 230 345 190" fill="#D0E1FD" stroke="#457B9D" stroke-width="3"/>
+    <text x="300" y="180" text-anchor="middle" font-size="22" font-weight="900" fill="#1D3557" font-family="Segoe UI, sans-serif">aⁿ</text>
+  </g>
+
+  <rect x="40" y="300" width="320" height="64" rx="20" fill="#EAF4FE" stroke="#FF7096" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="200" y="328" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#1D3557">Basis sama → pangkat</text>
+  <text x="200" y="350" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#1D3557">dijumlah (×) / dikurang (÷)</text>
+</svg>
